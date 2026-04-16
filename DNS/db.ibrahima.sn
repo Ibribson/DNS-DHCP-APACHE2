@@ -1,0 +1,15 @@
+;
+; BIND data file for local loopback interface
+;
+$TTL	604800
+ibrahima.sn.	IN	SOA	ns1.ibrahima.sn. ibsonlaye64@gmail.com. (
+			      2		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+;
+ibrahima.sn.	IN	NS	ns1.lrsi.sn.
+ns1.ibrahima.sn.	IN	A	127.0.0.1
+ns2.ibrahima.sn.	IN	A	127.0.0.2
+www.ibrahima.sn.	IN	A	127.0.0.1
